@@ -50,6 +50,7 @@ When I'm not wrangling clusters: re-reading **Marvel** runs, yelling at a **socc
 <a href="my-badges/old-issue-2.md"><img src="https://my-badges.github.io/my-badges/old-issue-2.png" alt="I closed an issue that was open for 2 years" title="I closed an issue that was open for 2 years" width="64"></a>
 <a href="my-badges/old-issue-6.md"><img src="https://my-badges.github.io/my-badges/old-issue-6.png" alt="I closed an issue that was open for 6 years" title="I closed an issue that was open for 6 years" width="64"></a>
 <a href="my-badges/old-issue-9.md"><img src="https://my-badges.github.io/my-badges/old-issue-9.png" alt="I closed an issue that was open for 9 years" title="I closed an issue that was open for 9 years" width="64"></a>
+<a href="my-badges/the-ultimate-question.md"><img src="https://my-badges.github.io/my-badges/the-ultimate-question.png" alt="I found the answer to the ultimate question of life, the universe, and everything!" title="I found the answer to the ultimate question of life, the universe, and everything!" width="64"></a>
 <!-- my-badges end -->
 
 ## 📊 The Stats
